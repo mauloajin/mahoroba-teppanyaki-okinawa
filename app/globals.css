@@ -242,3 +242,5 @@ footer address { font-style: normal; }
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition: none !important; }
 }
+
+.hero h1 small{display:block;font:400 14px/2 sans-serif;letter-spacing:.2em}.hero h1{overflow-wrap:anywhere}

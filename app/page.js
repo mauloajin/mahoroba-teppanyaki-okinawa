@@ -201,11 +201,7 @@ export default function Home() {
           </div>
           <div className="hero-copy">
             <p className="eyebrow">TEPPANYAKI · STEAK · WINE</p>
-            <h1 id="hero-title">
-              沖縄の実りを、
-              <br />
-              鉄板の上で。
-            </h1>
+            <h1 id="hero-title"><small>鉄板・沖縄</small>mahoroba</h1>
             <p className="hero-name">mahoroba 鉄板 沖縄</p>
             <p className="hero-lead">
               A5石垣牛、沖縄県産の熟成和牛、季節の野菜。
