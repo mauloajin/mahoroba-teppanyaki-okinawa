@@ -44,7 +44,7 @@ const faqs = [
 ];
 
 const areasJa = [
-  "mahoroba 鉄板 沖縄",
+  "mahoroba 鉄板 沖縄-Teppanyaki Steak&Wine Bar",
   "まほろば てっぱん おきなわ",
   "那覇",
   "那覇市",
@@ -119,8 +119,8 @@ const restaurantJsonLd = {
   "@context": "https://schema.org",
   "@type": "Restaurant",
   "@id": `${siteUrl}/#restaurant`,
-  name: fullName,
-  alternateName: ["mahoroba 鉄板 沖縄", "まほろば てっぱん おきなわ", "Mahoroba Teppanyaki Okinawa"],
+  name: "mahoroba 鉄板 沖縄-Teppanyaki Steak&Wine Bar",
+  alternateName: ["mahoroba 鉄板 沖縄-Teppanyaki Steak&Wine Bar", "まほろば てっぱん おきなわ", "Mahoroba Teppanyaki Okinawa"],
   url: siteUrl,
   image: [
     `${siteUrl}/images/official-08.webp`,
@@ -173,10 +173,7 @@ export default function Home() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
 
       <header className="site-header">
-        <a className="brand" href="#top" aria-label={`${fullName} トップ`}>
-          <span className="brand-main">mahoroba</span>
-          <span className="brand-sub">TEPPANYAKI · OKINAWA</span>
-        </a>
+        <a className="brand google-store-brand" href="#top" aria-label={`${fullName} トップ`}>{"mahoroba 鉄板 沖縄-Teppanyaki Steak&Wine Bar"}</a>
         <nav aria-label="メインナビゲーション">
           <a href="#experience">特徴</a>
           <a href="#menu">料理</a>
@@ -201,8 +198,8 @@ export default function Home() {
           </div>
           <div className="hero-copy">
             <p className="eyebrow">TEPPANYAKI · STEAK · WINE</p>
-            <h1 id="hero-title"><small>鉄板・沖縄</small>mahoroba</h1>
-            <p className="hero-name">mahoroba 鉄板 沖縄</p>
+            <h1 id="hero-title" className="google-store-title">{"mahoroba 鉄板 沖縄-Teppanyaki Steak&Wine Bar"}</h1>
+            <p className="hero-name">{"mahoroba 鉄板 沖縄-Teppanyaki Steak&Wine Bar"}</p>
             <p className="hero-lead">
               A5石垣牛、沖縄県産の熟成和牛、季節の野菜。
               <br />
@@ -350,7 +347,7 @@ export default function Home() {
             <p className="eyebrow">INFORMATION</p>
             <h2>店舗情報</h2>
           </div>
-          <dl className="info-list">
+          <dl className="info-list"><div className="google-store-name-row"><dt>店名</dt><dd>{"mahoroba 鉄板 沖縄-Teppanyaki Steak&Wine Bar"}</dd></div>
             <div><dt>正式店名</dt><dd>{fullName}</dd></div>
             <div><dt>読み方</dt><dd>まほろば てっぱん おきなわ</dd></div>
             <div><dt>住所</dt><dd>〒900-0032<br />{address}</dd></div>
@@ -477,10 +474,7 @@ export default function Home() {
       </main>
 
       <footer>
-        <div className="footer-brand">
-          <span className="brand-main">mahoroba</span>
-          <span>鉄板 沖縄 — Teppanyaki Steak&amp;Wine Bar</span>
-        </div>
+        <div className="footer-brand google-store-brand">{"mahoroba 鉄板 沖縄-Teppanyaki Steak&Wine Bar"}</div>
         <address>
           〒900-0032 {address}<br />
           <a href={`tel:${phone.replaceAll("-", "")}`}>{phone}</a>

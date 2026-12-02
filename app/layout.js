@@ -1,9 +1,10 @@
+import "./google-name.css";
 import "./globals.css";
 
 const siteUrl = "https://mahoroba-teppanyaki-okinawa.vercel.app";
 const fullName = "mahoroba 鉄板 沖縄-Teppanyaki Steak&Wine Bar";
 
-export const metadata = {
+const originalMetadata = {
   metadataBase: new URL(siteUrl),
   title: `${fullName}｜那覇・松山の鉄板焼き`,
   description:
@@ -45,3 +46,5 @@ export default function RootLayout({ children }) {
     </html>
   );
 }
+
+export const metadata = {...originalMetadata, title:"mahoroba 鉄板 沖縄-Teppanyaki Steak&Wine Bar", openGraph:{...originalMetadata.openGraph,title:"mahoroba 鉄板 沖縄-Teppanyaki Steak&Wine Bar"},twitter:{...originalMetadata.twitter,title:"mahoroba 鉄板 沖縄-Teppanyaki Steak&Wine Bar"}};
